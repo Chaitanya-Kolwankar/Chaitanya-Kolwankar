@@ -2,9 +2,9 @@
 
 # Chaitanya Kolwankar
 
-### I build GTM systems that tell a sales team *which account to call, and why.*
+### I build the systems a GTM team runs on.
 
-Signal-scored call lists &nbsp;·&nbsp; AI research briefs &nbsp;·&nbsp; Enrichment pipelines
+Sourcing &nbsp;·&nbsp; Enrichment &nbsp;·&nbsp; Scoring &nbsp;·&nbsp; Routing &nbsp;·&nbsp; Research briefs &nbsp;·&nbsp; Inbound triage
 
 ![Open to work](https://img.shields.io/badge/Open_to-remote_GTM_%26_AI_automation_roles-2ea44f?style=for-the-badge)
 
@@ -16,7 +16,17 @@ Signal-scored call lists &nbsp;·&nbsp; AI research briefs &nbsp;·&nbsp; Enrich
 
 ---
 
-## 🧭 How a build works
+## 🧩 The systems I build
+
+| System | The question it answers | Where it lives |
+| :-- | :-- | :-- |
+| **Sourcing** | Who should we be looking at? | Lead Engine: n8n, Google Maps scraper, Gemini scoring (in use, not public yet) |
+| **Enrichment and scoring** | Which accounts fit, and why now? | [gtm-kit](https://github.com/Chaitanya-Kolwankar/gtm-kit) |
+| **Routing and hand-offs** | Who gets it, and where does it land? | [gtm-call-list-pipeline](https://github.com/Chaitanya-Kolwankar/gtm-call-list-pipeline): Slack, HubSpot, Clay and sequencer CSVs |
+| **Research briefs** | What do I say on the call? | gtm-kit, [secfix-gtm-pipeline](https://github.com/Chaitanya-Kolwankar/secfix-gtm-pipeline) |
+| **Inbound triage** | Which inbound lead is worth a reply? | gtm-kit |
+
+### How the pieces connect
 
 ```mermaid
 flowchart LR
