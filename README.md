@@ -16,33 +16,27 @@ Sourcing &nbsp;·&nbsp; Enrichment &nbsp;·&nbsp; Scoring &nbsp;·&nbsp; Routing
 
 ---
 
-## 🧩 The systems I build
+## 🧩 What I build
 
-| System | The question it answers | Where it lives |
-| :-- | :-- | :-- |
-| **Sourcing** | Who should we be looking at? | Lead Engine: n8n, Google Maps scraper, Gemini scoring (in use, not public yet) |
-| **Enrichment and scoring** | Which accounts fit, and why now? | [gtm-kit](https://github.com/Chaitanya-Kolwankar/gtm-kit) |
-| **Routing and hand-offs** | Who gets it, and where does it land? | [gtm-call-list-pipeline](https://github.com/Chaitanya-Kolwankar/gtm-call-list-pipeline): Slack, HubSpot, Clay and sequencer CSVs |
-| **Research briefs** | What do I say on the call? | gtm-kit, [secfix-gtm-pipeline](https://github.com/Chaitanya-Kolwankar/secfix-gtm-pipeline) |
-| **Inbound triage** | Which inbound lead is worth a reply? | gtm-kit |
-
-### How the pieces connect
+One pipeline, five jobs. Each repo below covers part of it.
 
 ```mermaid
 flowchart LR
-    A[Company domains] --> B[Clean and dedupe<br/>one account table]
+    S[Source<br/>Maps scrape · domains] --> B[Enrich<br/>one account table]
+    I[Inbound lead] --> C
     B --> C[Score<br/>rules + AI why-now]
-    C --> D[Research briefs<br/>fact-checked]
-    D --> E[Hand-off<br/>call list · Clay · Slack · HubSpot]
+    C --> D[Brief<br/>fact-checked research]
+    D --> E[Route<br/>call list · Clay · Slack · HubSpot]
 ```
 
-## 🚀 Featured builds
+## 🚀 Builds
 
-| Build | What it does | Stack |
+| Build | What it does | Covers |
 | :-- | :-- | :-- |
-| [**gtm-call-list-pipeline**](https://github.com/Chaitanya-Kolwankar/gtm-call-list-pipeline) | Agency-ready pipeline: domains in, ranked call list with the reason to call, fact-checked briefs, Clay and sequencer CSVs, Slack and HubSpot payloads (dry-run) and a dashboard out. Runs with zero API keys. | Python · SQLite |
-| [**gtm-kit**](https://github.com/Chaitanya-Kolwankar/gtm-kit) | The config-driven engine underneath it: scoring, routing, research briefs, inbound triage and n8n workflows. A new client is a config change. | Python · n8n |
-| [**secfix-gtm-pipeline**](https://github.com/Chaitanya-Kolwankar/secfix-gtm-pipeline) | v1 built against a security-compliance company's stated GTM problems: no central data, no rep alerts, manual research. One command, a ranked call list and AI briefs. | Python · SQLite · LLM |
+| [**gtm-call-list-pipeline**](https://github.com/Chaitanya-Kolwankar/gtm-call-list-pipeline) | Domains in, ranked call list out, with the reason to call. Clay and sequencer CSVs, Slack and HubSpot payloads (dry-run) and a dashboard. Runs with zero API keys. | Enrich · Score · Brief · Route |
+| [**gtm-kit**](https://github.com/Chaitanya-Kolwankar/gtm-kit) | The config-driven engine underneath: scoring, routing, research briefs, inbound triage and n8n workflows. A new client is a config change. | Score · Brief · Route · Inbound |
+| [**secfix-gtm-pipeline**](https://github.com/Chaitanya-Kolwankar/secfix-gtm-pipeline) | v1 built against a security-compliance company's stated GTM problems: no central data, no rep alerts, manual research. One command, a ranked call list and AI briefs. | Score · Brief |
+| **Lead Engine** | n8n, Google Maps scraper and Gemini scoring for finding clients. In use, not public yet. | Source · Score |
 
 ## 🛠️ Stack
 
