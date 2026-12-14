@@ -1,44 +1,25 @@
-<div align="center">
-  <h1>Chaitanya Kolwankar</h1>
-  <p><b>Mid-Level Full Stack .NET Developer | 3.8 Years Experience</b></p>
-  <p><i>Bridging robust ASP.NET/IIS enterprise foundations with modern .NET 10 and React architectures.</i></p>
+# Chaitanya Kolwankar
 
-  <p>
-    <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  </p>
-</div>
+**I build GTM systems and AI automations.** Signal-scored call lists, AI research briefs and enrichment pipelines that hand a sales team the next account to call and the reason to call it.
 
----
+I come from nearly four years of production software (payments, reconciliation and multi-tenant B2B platforms), so what I build is meant to run on real data, not just demo well.
 
-### 👨‍💻 Engineering Profile
+## What I've built
 
-I architect scalable, high-performance enterprise applications. My background is rooted in optimizing legacy systems and scaling them into modern, distributed ecosystems. I focus on reducing latency, ensuring data integrity, and building strictly typed, component-driven client applications.
+- [**gtm-call-list-pipeline**](https://github.com/Chaitanya-Kolwankar/gtm-call-list-pipeline): company domains in, ranked call list with the reason to call, fact-checked briefs, Clay and sequencer CSVs, Slack and HubSpot payloads (dry-run) and a dashboard out. Runs with zero API keys.
+- [**gtm-kit**](https://github.com/Chaitanya-Kolwankar/gtm-kit): the config-driven engine underneath: scoring, routing, research briefs, inbound triage and n8n workflows.
+- [**secfix-gtm-pipeline**](https://github.com/Chaitanya-Kolwankar/secfix-gtm-pipeline): the first version, built for a security-compliance company's GTM problems. One command, a ranked call list and AI research briefs.
 
-*   **Current Focus:** Advancing through a structured Engineering Mastery Workflow, currently building a comprehensive platform utilizing a **React/TypeScript** frontend communicating with a **.NET 10 Web API** and **Entity Framework Core**.
-*   **Architecture:** Adhering to SOLID principles, Dependency Injection, and clean architectural patterns to ensure long-term maintainability.
+## Stack
 
----
+Python, SQLite, n8n, Clay-style enrichment, HubSpot and Slack integrations, LLM scoring and briefs (Gemini, Claude), SQL.
 
-### ⚙️ Technical Arsenal
+## Background
 
-#### Backend & Architecture
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![WebAPI](https://img.shields.io/badge/ASP.NET_Core-0058A1?style=for-the-badge&logo=dotnet&logoColor=white)
+- Software developer at VIVA Software Solutions since 2022: payment gateway integrations, a daily reconciliation service and a rules engine serving 12 institutions.
+- MSc Computer Science.
+- Based in Maharashtra, India. Remote, flexible on time zones.
 
-#### Data & ORM
-![MicrosoftSQLServer](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![EFCore](https://img.shields.io/badge/Entity_Framework-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-0058A1?style=for-the-badge&logo=nuget&logoColor=white)
+## Contact
 
-#### Frontend Ecosystem
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/typescript-%230074c1.svg?style=for-the-badge&logo=typescript&logoColor=white)
-
-#### Infrastructure & Tools
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
+Portfolio: [chaitanya-kolwankar.pages.dev](https://chaitanya-kolwankar.pages.dev)
